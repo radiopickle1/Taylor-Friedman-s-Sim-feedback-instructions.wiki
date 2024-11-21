@@ -1,0 +1,1 @@
+These instructions will teach you how to build the base of your motion simulator that will hold your pedals in your steering wheel as well as a gear shifter. This is what the servos will be attached to for the final build.
