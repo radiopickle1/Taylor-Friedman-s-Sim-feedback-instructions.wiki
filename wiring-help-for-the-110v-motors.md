@@ -1,0 +1,1 @@
+In this section, I’m going to help you set up sim tools with a 110v motor driver, so I will show you how to do everything from wiring your Arduino to setting up the software. also, if you decide to go with the same motors, I’m going with **you will have to print a different version of the motor bracket** to accommodate the smaller motor used.
