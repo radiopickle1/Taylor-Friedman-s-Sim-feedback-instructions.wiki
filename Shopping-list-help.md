@@ -1,0 +1,1 @@
+This is a list of all the links I used to buy the parts for my Sim rig. Please note that these aren’t the only places you can buy these parts. These are just the places I used and based on your location and the time that you’re purchasing these parts, shipping times and prices may change so you should do your own research to define what parts suppliers work best for you.
